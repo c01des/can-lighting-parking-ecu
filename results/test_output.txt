@@ -1,0 +1,16 @@
+Output of: python run.py test (g++ 13.2, Windows 10)
+
+[PASS] sender builds an 8-byte frame with ID 0x100
+[PASS] sender rejects invalid input
+[PASS] lighting: single LEDs and all off
+[PASS] lighting: right blinker 3006
+[PASS] lighting: left blinker 3007 and hazard 3008
+[PASS] lighting: unknown command
+[PASS] lighting: known issue, D2 conflict after 3001
+[PASS] parking: default threshold 20 cm
+[PASS] parking: no echo gives 999 cm
+[PASS] parking: sensor selection 3010 to 3013
+[PASS] parking: threshold change with 0030
+[PASS] parking: frames with another ID are ignored
+
+43 checks, 0 failed
