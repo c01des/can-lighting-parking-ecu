@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/status-academic%20project%202024%2F2025-lightgrey)
 
-**Project status.** Academic project at ENSAM Rabat, 2024/2025: second-year project (PFA) in the Electrical Energy and Digital Industries program, done by a team of two students and presented on 26 May 2025. The Arduino firmware, the MATLAB App Designer GUI and the lab photos are the **original project files, unchanged**. The PC simulator (`sim/`), the tests, the figures and this README were added later, for this repository.
+**Project status.** Academic project at ENSAM Rabat, 2024/2025: second-year project (PFA) in the Electrical Energy and Digital Industries program, done as a team of two (Raja Elhassan and Safae El Barge) and presented on 26 May 2025. The Arduino firmware, the MATLAB App Designer GUI and the lab photos are the **original project files, unchanged**. The PC simulator (`sim/`), the tests, the figures and this README were added later, for this repository.
 
 ---
 
@@ -413,5 +413,7 @@ flowchart LR
 ## 13. Author and license
 
 **Raja Elhassan** ([c01des](https://github.com/c01des))
+
+Original 2025 project: Raja Elhassan and Safae El Barge. The simulator, tests and documentation in this repository: Raja Elhassan.
 
 Released under the [MIT License](LICENSE).

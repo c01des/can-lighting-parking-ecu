@@ -39,7 +39,7 @@ dfea9c4a02cd4549c56156de5fc7b0ecf93994263b36160a25d0c09c515c212c  PFA_AUTOMOTIVE
 |---|---|
 | `Interface AppDesigner/simulation.mlapp` | Same code as `PFA_AUTOMOTIVE.mlapp`; only the class name differs. |
 | `Interface AppDesigner/car (1).png` | Source of the picture unknown. The GUI loads it, so the GUI shows no car picture without it. |
-| Both reports (.docx) and the slides (.pptx) | Contain names of your teammate and supervisor; the analysis report is 10 MB. Facts used in the README are cited by section. |
+| Both reports (.docx) and the slides (.pptx) | Contain your supervisor's name and jury details; the analysis report is 10 MB. Facts used in the README are cited by section. |
 | Videos (85 MB, 99 MB) and the 4 MB photos | Over the 10 MB limit or not needed. |
 | Report images of the Arduino pinout, MCP2515 module, logos | Probably not your own images. |
 | Photos with people in them | Privacy. |
@@ -68,8 +68,8 @@ dfea9c4a02cd4549c56156de5fc7b0ecf93994263b36160a25d0c09c515c212c  PFA_AUTOMOTIVE
 
 | # | Choice | Why | Please check |
 |---|---|---|---|
-| A1 | "Team of two students", teammate not named | You have not answered Q3 yet | Do you want her named? |
-| A2 | MIT license, copyright "Raja Elhassan" only | Standard for a personal portfolio | The firmware was written in a team. Is your teammate OK with an MIT release? Should she be in the copyright line? |
+| A1 | Teammate named in the README (status note and author section) | Your answer to Q3 | Done |
+| A2 | MIT license, copyright "Raja Elhassan" only | Standard for a personal portfolio | The firmware was written with Safae El Barge. Is she OK with an MIT release? Should she be in the copyright line? |
 | A3 | MCP2515 INT on D2, wiring as in the README | Report section 1.3 wiring table | Matches your build? |
 | A4 | Simulator speed of sound = 0.034 cm/µs, same as the firmware | Keeps the simulator about logic, not sensor physics | OK |
 | A5 | Ultrasonic sensors described as "trigger/echo ultrasonic sensors", no model name | The report does not name the model | If you know it (HC-SR04?), I can add it |
@@ -93,5 +93,5 @@ the repository is published.
 
 ## 7. Open questions
 
-- Q3: name your teammate? (A1, A2)
+- A2: license and copyright line, given that the firmware is shared work.
 - Should I add the two-line D2 fix as a separate, clearly marked file (for example `firmware-fixed/`), or keep only the proposal above?
