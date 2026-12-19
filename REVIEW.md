@@ -69,7 +69,7 @@ dfea9c4a02cd4549c56156de5fc7b0ecf93994263b36160a25d0c09c515c212c  PFA_AUTOMOTIVE
 | # | Choice | Why | Please check |
 |---|---|---|---|
 | A1 | Teammate named in the README (status note and author section) | Your answer to Q3 | Done |
-| A2 | MIT license, copyright "Raja Elhassan" only | Standard for a personal portfolio | The firmware was written with Safae El Barge. Is she OK with an MIT release? Should she be in the copyright line? |
+| A2 | MIT license, copyright "Raja Elhassan" only | Your decision | Done |
 | A3 | MCP2515 INT on D2, wiring as in the README | Report section 1.3 wiring table | Matches your build? |
 | A4 | Simulator speed of sound = 0.034 cm/µs, same as the firmware | Keeps the simulator about logic, not sensor physics | OK |
 | A5 | Ultrasonic sensors described as "trigger/echo ultrasonic sensors", no model name | The report does not name the model | If you know it (HC-SR04?), I can add it |
@@ -93,5 +93,4 @@ the repository is published.
 
 ## 7. Open questions
 
-- A2: license and copyright line, given that the firmware is shared work.
 - Should I add the two-line D2 fix as a separate, clearly marked file (for example `firmware-fixed/`), or keep only the proposal above?
