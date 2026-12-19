@@ -1,0 +1,5 @@
+# Keep the original project files byte-for-byte (CRLF line endings, binary .mlapp).
+firmware/** -text
+matlab/** -text
+*.jpg binary
+*.png binary
