@@ -1,0 +1,23 @@
+> PC sends "3006" to Send-Lighting
+  CAN frame: ID=0x100 DLC=8 DATA=33 30 30 36 00 00 00 00
+> PC sends "3007" to Send-Lighting
+  CAN frame: ID=0x100 DLC=8 DATA=33 30 30 37 00 00 00 00
+> PC sends "3008" to Send-Lighting
+  CAN frame: ID=0x100 DLC=8 DATA=33 30 30 38 00 00 00 00
+
+--- Serial output of Send-Lighting ---
+MCP2515 initialisé avec succès !
+Prêt à envoyer les commandes CAN...
+Commande envoyée : 3006
+Commande envoyée : 3007
+Commande envoyée : 3008
+
+--- Serial output of Receiver-Lighting ---
+MCP2515 initialisé avec succès !
+Récepteur prêt...
+Commande reçue : 3006
+Clignotement droit activé
+Commande reçue : 3007
+Clignotement gauche activé
+Commande reçue : 3008
+Feux de détresse activés

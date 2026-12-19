@@ -1,0 +1,2 @@
+# Only needed for "python run.py results" (figures). The tests need no Python packages.
+matplotlib==3.10.8
